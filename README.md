@@ -46,22 +46,6 @@
 
 </div>
 
----
-
-### 📊 GitHub Activity
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=link2427&show_icons=true&theme=github_dark&border_color=30363d&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&hide_border=false" />
-
-<br>
-
-> *Most of my work is done on corporate GitLab and isn't tracked here.*
-
-</div>
-
----
-
 <div align="center">
 
 [![Personal Website](https://img.shields.io/badge/Personal_Website-jacob--neel.com-58a6ff?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jacob-neel.com)
